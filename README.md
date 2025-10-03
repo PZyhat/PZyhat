@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Piotr 👋
 
-<!--
-**PZyhat/PZyhat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎮 C++ / raylib
+- [cpp-raylib-bigball-edu](https://github.com/YourUser/cpp-raylib-bigball-edu) — simple physics ball sandbox
+- [cpp-raylib-player-platform](...) — platformer movement playground
+- [cpp-raylib-rpg-edu](...) — top-down RPG prototype
+- [cpp-raylib-snake-edu](...) — classic snake clone with a twist 
 
-Here are some ideas to get you started:
+## 🧠 Python / ML
+- (soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧱 Unreal / Unity
+- (links later)
